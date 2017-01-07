@@ -39,7 +39,7 @@ Removes a post by its id from the user's feed.
 ### Example
 ```json
 {
-  "status": 200,
+  "status": 204,
   "data": {}
 }
 ```
