@@ -12,7 +12,10 @@ Returns the feed collection of a user. Sorted by createdAt
 - PRIVATE -- can't be visible by other users
 
 ### Response:
+- person -- Owner of the feed
 - timestamp -- Contains a date when was the last request. In milliseconds. 
+- feed -- Array of feed items. Note: If parameter `t` is specified `feed` contains items which were added before `t` date.
+
 
 ### Example
 ```json
