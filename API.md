@@ -14,7 +14,7 @@ Returns the feed collection of a user. Sorted by createdAt
 ### Response:
 - person -- Owner of the feed
 - timestamp -- Contains a date when was the last request. In milliseconds. 
-- feed -- Array of feed items. Note: If parameter `t` is specified `feed` contains items which were added before `t` date.
+- feed -- Array of feed items. Note: If parameter `t` is specified `feed` contains items which were added after `t` date.
 
 
 ### Example
