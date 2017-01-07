@@ -1,5 +1,27 @@
-### GET /api/feed
+## GET /api/feed
 
-Query Params:
+Returns the feed collection of a user. Sorted by createdAt
+
+### Query Params:
 - uid -- User Id. Returns feed items of a given user id
+- type -- PUBLIC, PRIVATE. When no value specified all types will be returned.
 - t -- Returns feed items which were added after a given timestamp.
+
+### Allowed type values:
+- PUBLIC -- can be visible by other users
+- PRIVATE -- can't be visible by other users
+
+### Response:
+- timestamp -- Contains a date when was the last request. In milliseconds. 
+
+### Example
+```json
+{
+  "status": 200,
+  "data": {
+    "person": {},
+    "feed": [],
+    "timestamp": "1483783679380"
+  }
+}
+```
