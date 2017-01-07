@@ -28,3 +28,18 @@ Returns the feed collection of a user. Sorted by createdAt
   }
 }
 ```
+
+## DELETE /api/feed
+
+Removes a post by its id from the user's feed.
+
+### Query Params
+- id -- Post id.
+
+### Example
+```json
+{
+  "status": 200,
+  "data": {}
+}
+```
