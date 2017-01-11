@@ -25,3 +25,17 @@ Stores graphs that user add
   - url `string` -- image's original url
   - urlHash `string` -- image's url hash
   - s3Key `string` -- amazon s3 object key (doesn't contain an `endpoint` and a bucket name)
+
+
+## User
+
+Stores users
+
+#### Attributes
+- email `string`
+- emailMd5Hash `string`
+- gravatarUrl `string`
+- username `string`
+- givenName `string`
+- surname `string`
+- stormpathHref `string`
