@@ -5,6 +5,7 @@ Stores user's posts
 #### Attributes
 - owner `mongoId` -- owner of a post
 - graph `object` -- graph object, when available
+- comment `string` -- this text will be added above the graph
 - sharedBy `mongoId` -- user how shared a post, when available
 - clickCount `number` -- number of clicks
 - upvoteCount `number` -- number of up votes, when availbale
