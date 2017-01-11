@@ -15,11 +15,11 @@ Stores user's posts
 Stores graphs that user add
 
 #### Attributes
-- url `string`
-- urlHash `string`
-- hostname 
-- title
-- desc
+- url `string` -- graph's url
+- urlHash `string` -- graph's url hash string
+- hostname -- graph's hostname
+- title -- graph's title
+- desc -- graph's description, when available
 - image `object`
   - url `string` -- image's original url
   - urlHash `string` -- image's url hash
