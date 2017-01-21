@@ -1,6 +1,6 @@
 ## Create a post
 ```
-POST /api/feed
+POST /api/post
 ```
 
 #### Parameters
