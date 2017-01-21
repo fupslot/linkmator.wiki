@@ -7,7 +7,7 @@ POST /api/feed
 
 |Name|Type|Description
 |----|:----:|-----------|
-|data|string|A graph id
+|graphId|string|A graph id
 
 
 ## Create a graph
