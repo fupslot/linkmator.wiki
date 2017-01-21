@@ -1,3 +1,16 @@
+## Create a post
+```
+POST /api/feed
+```
+
+#### Parameters
+
+|Name|Type|Description
+|----|:----:|-----------|
+|data|object||
+|data.graphId|string|A graph id
+
+
 ## Create a graph
 ```
 POST /api/graph
