@@ -1,3 +1,25 @@
+## Delete a post
+
+```
+DELETE /api/posts?id=
+```
+
+#### Parameters
+
+|Name|Type|Description
+|----|:----:|-----------|
+|id|string|A post id
+
+#### Response
+Status: 200 OK
+
+```json
+{
+  "status": 200,
+  "data": {}
+}
+```
+
 ## Get posts
 
 ```
