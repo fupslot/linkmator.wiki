@@ -8,7 +8,7 @@ GET /api/friends
 
 |Name|Type|Description
 |----|:----:|-----------|
-|s|string| When this parameter is specified it will return a list where each person name matches its value
+|query|string| When this parameter is specified it will return a list where each person name matches its value
 
 #### Response
 Status: 200 OK
