@@ -3,7 +3,7 @@
 ```
 GET /api/friends
 ```
-Returns a list of friends. (Only why approved the friendship)
+Returns a list of friends. (Only who approved the friendship)
 
 #### Parameters
 
